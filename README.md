@@ -12,6 +12,7 @@
 [![Firmware](https://img.shields.io/badge/firmware-C%20%2F%20C%2B%2B-4cb3f0?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0d3a55)](#firmware)
 [![Chips](https://img.shields.io/badge/chips-ESP32--S3%20%7C%20RP2350%20%7C%20ATtiny-4cb3f0?style=flat-square&labelColor=0d3a55)](#projects)
 [![Status](https://img.shields.io/badge/status-not%20built%20yet-4cb3f0?style=flat-square&labelColor=0d3a55)](#status)
+[![License](https://img.shields.io/badge/license-MIT-4cb3f0?style=flat-square&labelColor=0d3a55)](LICENSE)
 
 [**Projects**](#projects) &nbsp;&middot;&nbsp; [Status](#status) &nbsp;&middot;&nbsp; [Ordering a Board](#ordering-a-board) &nbsp;&middot;&nbsp; [Firmware](#firmware)
 
@@ -25,7 +26,7 @@
 | :--- | :--- |
 | **Overview** | [Projects](#projects) &middot; [Status](#status) |
 | **Build** | [Prerequisites](#prerequisites) &middot; [Ordering a Board](#ordering-a-board) &middot; [Firmware](#firmware) |
-| **Reference** | [Versions](#versions) |
+| **Reference** | [Versions](#versions) &middot; [License](#license) |
 
 <br>
 
@@ -38,9 +39,9 @@
 | [**firefly-jar-electronics**](firefly-jar-electronics/README.md) | 24 small boards that flash and sync by seeing each other, with no leader and no data wire. | ATtiny412 | Firefly and meadow (power) boards, 2 layers |
 | [**snowflake-earring**](snowflake-earring/README.md) | Six-arm earring with 30 LEDs, seven animations and a CR1220 coin cell. | ATtiny1616 | 46.8 mm tip to tip, 2 layers |
 
-| CUBE16 | firefly-jar-electronics | snowflake-earring |
-| :---: | :---: | :---: |
-| <img src="CUBE16/docs/board-top.jpg" height="260" alt="CUBE16 board from above: a 16 by 16 grid of LED pads with the driver parts along the bottom edge"> | <img src="firefly-jar-electronics/boards.png" height="260" alt="Front and back of the firefly-shaped board and the round meadow board"> | <img src="snowflake-earring/images/front.png" height="260" alt="Front of the white and gold snowflake board with its LEDs, chip and button"> |
+| CUBE16 | ferrite64 | firefly-jar-electronics | snowflake-earring |
+| :---: | :---: | :---: | :---: |
+| <img src="CUBE16/docs/board-top.jpg" height="180" alt="CUBE16 board from above: a 16 by 16 grid of LED pads with the driver parts along the bottom edge"> | <img src="ferrite64/docs/board-top.png" height="180" alt="ferrite64 board from above: an 8 by 8 grid of core positions, with the Pico 2 at the top right"> | <img src="firefly-jar-electronics/boards.png" height="180" alt="Front and back of the firefly-shaped board and the round meadow board"> | <img src="snowflake-earring/images/front.png" height="180" alt="Front of the white and gold snowflake board with its LEDs, chip and button"> |
 
 These are drawings from the board files, not photos.
 
@@ -105,3 +106,9 @@ cd hardware
 git tag --list "CUBE16/*"
 git log --oneline -- CUBE16
 ```
+
+<br>
+
+## License
+
+[MIT](LICENSE), for the board designs, firmware and docs. Symbols, footprints and 3D models that come from the KiCad libraries keep their own license: CC BY-SA 4.0 with the KiCad design exception.
