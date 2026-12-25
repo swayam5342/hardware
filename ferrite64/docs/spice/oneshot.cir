@@ -1,0 +1,16 @@
+* one-shot: how long can DRV_OE_N stay low if PULSE sticks high? 74AHCT1G14 falling threshold 0.5..1.6 V
+Vp p 0 PULSE(0 3.3 1u 5n 5n 60u 100u)
+Rg p pg 40
+C1 pg n 1n
+R1 n 0 10k
+D1 0 n DS
+.model DS D(IS=1u RS=2 N=1.05)
+.tran 10n 70u
+.control
+run
+meas tran tr when v(n)=1.9 rise=1
+meas tran ta when v(n)=1.6 fall=1
+meas tran tb when v(n)=0.5 fall=1
+meas tran vmin min v(n)
+.endc
+.end

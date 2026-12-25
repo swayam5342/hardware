@@ -1,0 +1,46 @@
+* sense chain: 35 mV / 0.6 us core pulse, op amp with 8 mV offset and 100 MHz GBW, thresholds from divider
+.param VOS=8m
+Vcc vcc 0 3.3
+* reference
+R15 vcc thp 10k
+R16 thp vref 2.2k
+R17 vref thn 2.2k
+R18 thn 0 10k
+C17 thp 0 100n
+C18 vref 0 100n
+C19 thn 0 100n
+* VMID buffer (single pole 100 MHz GBW)
+.subckt oa p n o vcc
+Ein x 0 p n 1e4
+Rp x y 1k
+Cp y 0 15.9n
+Bo o1 0 V=max(0.05,min(3.25,V(y)))
+Ro o1 o 10
+.ends
+Xb vref vmid vmid vcc oa
+* core emf in series with sense wire
+Vc s1 sn PULSE(0 35m 2u 0.25u 0.35u 0.4u 20u)
+Rw s1 sp 1.5
+R8 sp vmid 100
+R9 vmid sn 100
+R10 sp inp 1k
+R11 sn inn 1k
+R12 inp vmid 20k
+C12 inp 0 2p
+R13 inn out 20k
+C13 inn 0 2p
+Vos inp2 inp {VOS}
+Xa inp2 inn out vcc oa
+C16 out sac 100n
+R14 sac vmid 10k
+.tran 5n 8u 0 5n
+.control
+run
+meas tran voff find v(out) at=1u
+meas tran vpk max v(sac)
+meas tran vth find v(thp) at=1u
+meas tran t1 when v(sac)=1.9476 rise=1
+meas tran t2 when v(sac)=1.9476 fall=1
+meas tran vmn min v(sac)
+.endc
+.end

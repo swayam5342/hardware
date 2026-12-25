@@ -1,0 +1,41 @@
+* one half-select line: VDRV 3.5 V, 10 ohm, FETs driven by AHCT595, 8 cores as ~0.15 uH, wire 0.15 ohm
+.param VD=3.5
+V5 v5 0 5
+Vd vd 0 {VD}
+.model NF NMOS(LEVEL=1 VTO=0.7 KP=8 RD=0.02 RS=0.02 CGSO=0 CGDO=0)
+.model PF PMOS(LEVEL=1 VTO=-0.65 KP=6 RD=0.03 RS=0.03 CGSO=0 CGDO=0)
+* P side of row half bridge, gate from register (50 ohm), pull-up 1k
+Vgp gpd 0 PULSE(5 0 1u 3n 3n 3u 20u)
+Rgp gpd gp 50
+Cgp gp vd 540p
+M1 a gp vd vd PF W=1u L=1u
+Dp a vd DB
+Dn 0 a DB
+.model DB D(IS=1n RS=0.05 CJO=80p)
+Rw a b 0.15
+Lw b c 0.15u
+R6 c d 10
+Vgn gnd2 0 PULSE(0 5 1u 3n 3n 3u 20u)
+Rgn gnd2 gn 50
+Cgn gn 0 400p
+M2 d gn 0 0 NF W=1u L=1u
+Dp2 d vd DB
+Dn2 0 d DB
+.tran 2n 8u
+.control
+run
+let i=-@m.xx[id]
+meas tran ipk find i(Lw) at=3u
+meas tran imax max i(Lw)
+meas tran imin min i(Lw)
+meas tran t10 when i(Lw)=0.034 rise=1
+meas tran t90 when i(Lw)=0.30 rise=1
+meas tran toff when i(Lw)=0.034 fall=1
+alter Vd=1.95
+run
+meas tran ilow find i(Lw) at=3u
+alter Vd=4.5
+run
+meas tran ihigh find i(Lw) at=3u
+.endc
+.end
