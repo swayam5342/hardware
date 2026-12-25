@@ -1,0 +1,11 @@
+Board,Reference,Part,Package,For 1 board,To buy with spares
+Firefly,U1,ATtiny412-SSN microcontroller,SOIC-8,1,30
+Firefly,Q1 and Q2,TEMT6000X01 light sensor,4 x 2 mm,2,60
+Firefly,R1,330 ohm resistor,1206,1,30
+Firefly,R2,22 kohm resistor,1206,1,30
+Firefly,C1,100 nF 25 V capacitor,1206,1,30
+Firefly,D1,"5 mm diffused LED, yellow-green 570 nm",5 mm,1,30
+Meadow,J1,GCT USB4125 USB-C socket (6-pin power only),SMD and tabs,1,2
+Meadow,F0,"Resettable fuse, 0.5 A hold, 6 V or more",1206,1,2
+Meadow,C1,10 uF 16 V capacitor,1206,1,2
+Meadow,R1 and R2,5.1 kohm resistor,1206,2,6
