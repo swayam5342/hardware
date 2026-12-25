@@ -1,0 +1,19 @@
+; One memory pulse with cycle-exact timing. State machine clock: 100 MHz (10 ns).
+; SET pins: bit 0 = DRV_RCLK, bit 1 = PULSE.   IN pins: SA_POS, SA_NEG.
+; The select word is already latched and the all-off word is waiting in the shift registers.
+.program core_pulse
+.wrap_target
+    pull block              ; hold time after the last sample, in 10 ns steps
+    mov y, osr
+    set x, 15
+    set pins, 0b10          ; PULSE high: line current on
+sample:
+    in pins, 2      [7]     ; 16 samples, 110 ns apart
+    jmp x-- sample  [2]
+hold:
+    jmp y-- hold
+    set pins, 0b11          ; RCLK rises: all-off word latched, current off
+    nop             [7]
+    set pins, 0b00
+    push block
+.wrap
