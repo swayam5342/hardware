@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "cube16")(type "KiCad")(uri "${KIPRJMOD}/cube16.kicad_sym")(options "")(descr "CUBE16 project symbols"))
+)

@@ -1,0 +1,416 @@
+(kicad_symbol_lib
+  (version 20220914)
+  (generator cube16_gen)
+  (symbol "PMOS_SO8"
+    (pin_names hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q" (at 5.08 1.905 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "PMOS_SO8" (at 5.08 0 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "" (at 5.08 -1.905 0) (effects (font (size 1.27 1.27) italic) (justify left) hide))
+    (property "Datasheet" "" (at 5.08 -3.81 0) (effects (font (size 1.27 1.27)) (justify left) hide))
+    (property "ki_keywords" "P-channel MOSFET, SO-8, S S S G D D D D"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "P-channel MOSFET, SO-8, S S S G D D D D"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "PMOS_SO8_0_1"
+      (polyline (pts (xy 0.254 0) (xy -2.54 0)) (stroke (width 0) (type default)) (fill (type none)))
+      (polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy 0.762 2.286) (xy 0.762 1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy 2.54 2.54) (xy 2.54 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+      (polyline
+        (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+        (stroke (width 0) (type default))
+        (fill (type none)))
+      (polyline
+        (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+        (stroke (width 0) (type default))
+        (fill (type none)))
+      (polyline
+        (pts (xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0))
+        (stroke (width 0) (type default))
+        (fill (type outline)))
+      (polyline
+        (pts (xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254))
+        (stroke (width 0) (type default))
+        (fill (type none)))
+      (polyline
+        (pts (xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381))
+        (stroke (width 0) (type default))
+        (fill (type none)))
+      (circle (center 1.651 0) (radius 2.794) (stroke (width 0.254) (type default)) (fill (type none)))
+      (circle (center 2.54 -1.778) (radius 0.254) (stroke (width 0) (type default)) (fill (type outline)))
+      (circle (center 2.54 1.778) (radius 0.254) (stroke (width 0) (type default)) (fill (type outline))))
+    (symbol "PMOS_SO8_1_1"
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54) hide
+        (name "S" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54) hide
+        (name "S" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "G" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54) hide
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54) hide
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54) hide
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27)))))))
+  (symbol "TLC5927"
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U" (at 0 23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "TLC5927" (at 0 -23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "16-channel constant-current LED sink driver"
+      (at 0 0 0)
+      (effects (font (size 1.27 1.27)) hide))
+    (symbol "TLC5927_0_1"
+      (rectangle
+        (start -10.16 21.59)
+        (end 10.16 -21.59)
+        (stroke (width 0.254) (type default))
+        (fill (type background))))
+    (symbol "TLC5927_1_1"
+      (pin power_in line
+        (at -12.70 19.05 0)
+        (length 2.54)
+        (name "VDD" (effects (font (size 1.27 1.27))))
+        (number "24" (effects (font (size 1.27 1.27)))))
+      (pin input line
+        (at -12.70 16.51 0)
+        (length 2.54)
+        (name "SDI" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27)))))
+      (pin input line
+        (at -12.70 13.97 0)
+        (length 2.54)
+        (name "CLK" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27)))))
+      (pin input line
+        (at -12.70 11.43 0)
+        (length 2.54)
+        (name "LE" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27)))))
+      (pin input line
+        (at -12.70 8.89 0)
+        (length 2.54)
+        (name "~{OE}" (effects (font (size 1.27 1.27))))
+        (number "21" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 6.35 0)
+        (length 2.54)
+        (name "R-EXT" (effects (font (size 1.27 1.27))))
+        (number "23" (effects (font (size 1.27 1.27)))))
+      (pin output line
+        (at -12.70 3.81 0)
+        (length 2.54)
+        (name "SDO" (effects (font (size 1.27 1.27))))
+        (number "22" (effects (font (size 1.27 1.27)))))
+      (pin power_in line
+        (at -12.70 1.27 0)
+        (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 19.05 180)
+        (length 2.54)
+        (name "OUT0" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 16.51 180)
+        (length 2.54)
+        (name "OUT1" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 13.97 180)
+        (length 2.54)
+        (name "OUT2" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 11.43 180)
+        (length 2.54)
+        (name "OUT3" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 8.89 180)
+        (length 2.54)
+        (name "OUT4" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 6.35 180)
+        (length 2.54)
+        (name "OUT5" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 3.81 180)
+        (length 2.54)
+        (name "OUT6" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 1.27 180)
+        (length 2.54)
+        (name "OUT7" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -1.27 180)
+        (length 2.54)
+        (name "OUT8" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -3.81 180)
+        (length 2.54)
+        (name "OUT9" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -6.35 180)
+        (length 2.54)
+        (name "OUT10" (effects (font (size 1.27 1.27))))
+        (number "15" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -8.89 180)
+        (length 2.54)
+        (name "OUT11" (effects (font (size 1.27 1.27))))
+        (number "16" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -11.43 180)
+        (length 2.54)
+        (name "OUT12" (effects (font (size 1.27 1.27))))
+        (number "17" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -13.97 180)
+        (length 2.54)
+        (name "OUT13" (effects (font (size 1.27 1.27))))
+        (number "18" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -16.51 180)
+        (length 2.54)
+        (name "OUT14" (effects (font (size 1.27 1.27))))
+        (number "19" (effects (font (size 1.27 1.27)))))
+      (pin open_collector line
+        (at 12.70 -19.05 180)
+        (length 2.54)
+        (name "OUT15" (effects (font (size 1.27 1.27))))
+        (number "20" (effects (font (size 1.27 1.27)))))))
+  (symbol "CUBE_TILE_4x4"
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J" (at 0 23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "CUBE_TILE_4x4" (at 0 -23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "4 x 4 LED column wires" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "CUBE_TILE_4x4_0_1"
+      (rectangle
+        (start -10.16 21.59)
+        (end 10.16 -21.59)
+        (stroke (width 0.254) (type default))
+        (fill (type background))))
+    (symbol "CUBE_TILE_4x4_1_1"
+      (pin passive line
+        (at -12.70 19.05 0)
+        (length 2.54)
+        (name "x0 y0" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 16.51 0)
+        (length 2.54)
+        (name "x1 y0" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 13.97 0)
+        (length 2.54)
+        (name "x2 y0" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 11.43 0)
+        (length 2.54)
+        (name "x3 y0" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 8.89 0)
+        (length 2.54)
+        (name "x0 y1" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 6.35 0)
+        (length 2.54)
+        (name "x1 y1" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 3.81 0)
+        (length 2.54)
+        (name "x2 y1" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 1.27 0)
+        (length 2.54)
+        (name "x3 y1" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -1.27 0)
+        (length 2.54)
+        (name "x0 y2" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -3.81 0)
+        (length 2.54)
+        (name "x1 y2" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -6.35 0)
+        (length 2.54)
+        (name "x2 y2" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -8.89 0)
+        (length 2.54)
+        (name "x3 y2" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -11.43 0)
+        (length 2.54)
+        (name "x0 y3" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -13.97 0)
+        (length 2.54)
+        (name "x1 y3" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -16.51 0)
+        (length 2.54)
+        (name "x2 y3" (effects (font (size 1.27 1.27))))
+        (number "15" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -19.05 0)
+        (length 2.54)
+        (name "x3 y3" (effects (font (size 1.27 1.27))))
+        (number "16" (effects (font (size 1.27 1.27)))))))
+  (symbol "LAYER_RISERS"
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J" (at 0 23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "LAYER_RISERS" (at 0 -23.19 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "16 LED layer wires" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "LAYER_RISERS_0_1"
+      (rectangle
+        (start -10.16 21.59)
+        (end 10.16 -21.59)
+        (stroke (width 0.254) (type default))
+        (fill (type background))))
+    (symbol "LAYER_RISERS_1_1"
+      (pin passive line
+        (at -12.70 19.05 0)
+        (length 2.54)
+        (name "LAYER0" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 16.51 0)
+        (length 2.54)
+        (name "LAYER1" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 13.97 0)
+        (length 2.54)
+        (name "LAYER2" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 11.43 0)
+        (length 2.54)
+        (name "LAYER3" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 8.89 0)
+        (length 2.54)
+        (name "LAYER4" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 6.35 0)
+        (length 2.54)
+        (name "LAYER5" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 3.81 0)
+        (length 2.54)
+        (name "LAYER6" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 1.27 0)
+        (length 2.54)
+        (name "LAYER7" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -1.27 0)
+        (length 2.54)
+        (name "LAYER8" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -3.81 0)
+        (length 2.54)
+        (name "LAYER9" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -6.35 0)
+        (length 2.54)
+        (name "LAYER10" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -8.89 0)
+        (length 2.54)
+        (name "LAYER11" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -11.43 0)
+        (length 2.54)
+        (name "LAYER12" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -13.97 0)
+        (length 2.54)
+        (name "LAYER13" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -16.51 0)
+        (length 2.54)
+        (name "LAYER14" (effects (font (size 1.27 1.27))))
+        (number "15" (effects (font (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -19.05 0)
+        (length 2.54)
+        (name "LAYER15" (effects (font (size 1.27 1.27))))
+        (number "16" (effects (font (size 1.27 1.27))))))))
