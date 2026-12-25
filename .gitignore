@@ -1,0 +1,12 @@
+# Editor and KiCad local files
+.vscode/
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*
+_autosave-*
+
+# Build output
+build/
+__pycache__/
