@@ -34,10 +34,10 @@
 
 | Project | What it is | Chip | Board |
 | :--- | :--- | :--- | :--- |
-| [**CUBE16**](CUBE16/README.md) | 16 x 16 x 16 LED cube, about 118 refreshes a second, 64 brightness levels per LED. Takes patterns over Wi-Fi or USB. | ESP32-S3 | 250 x 300 mm, 2 layers |
 | [**ferrite64**](ferrite64/README.md) | 8 bytes of non-volatile memory in hand-woven ferrite cores. A PC sees it as a small USB drive. | RP2350 (Pico 2) | 100 x 100 mm, 4 layers |
 | [**firefly-jar-electronics**](firefly-jar-electronics/README.md) | 24 small boards that flash and sync by seeing each other, with no leader and no data wire. | ATtiny412 | Firefly and meadow (power) boards, 2 layers |
 | [**snowflake-earring**](snowflake-earring/README.md) | Six-arm earring with 30 LEDs, seven animations and a CR1220 coin cell. | ATtiny1616 | 46.8 mm tip to tip, 2 layers |
+| [**CUBE16**](CUBE16/README.md) | 16 x 16 x 16 LED cube, about 118 refreshes a second, 64 brightness levels per LED. Takes patterns over Wi-Fi or USB. | ESP32-S3 | 250 x 300 mm, 2 layers |
 
 | ferrite64 | firefly-jar-electronics | snowflake-earring |
 | :---: | :---: | :---: |
@@ -77,10 +77,10 @@ Upload the Gerbers to a board maker. Layer count, thickness, finish and minimum 
 
 | Project | Gerbers | Parts list |
 | :--- | :--- | :--- |
-| **CUBE16** | [`gerbers.zip`](CUBE16/fab/gerbers.zip) | [`bom.csv`](CUBE16/fab/bom.csv) |
 | **ferrite64** | [`gerbers/`](ferrite64/fab/gerbers) (zip the folder first) | [`bom.csv`](ferrite64/fab/bom.csv) |
 | **firefly-jar-electronics** | [`firefly-gerbers.zip`](firefly-jar-electronics/firefly-gerbers.zip) and [`meadow-gerbers.zip`](firefly-jar-electronics/meadow-gerbers.zip) | [`parts.csv`](firefly-jar-electronics/parts.csv) |
 | **snowflake-earring** | [`snowflake-earring-gerbers.zip`](snowflake-earring/fab/snowflake-earring-gerbers.zip) | [`bom.csv`](snowflake-earring/fab/bom.csv) |
+| **CUBE16** | [`gerbers.zip`](CUBE16/fab/gerbers.zip) | [`bom.csv`](CUBE16/fab/bom.csv) |
 
 > [!TIP]
 > If the maker also solders the parts, check every part's rotation in their preview. Their zero angle often differs from KiCad's.
@@ -91,10 +91,10 @@ Upload the Gerbers to a board maker. Layer count, thickness, finish and minimum 
 
 | Project | Source | How to load it |
 | :--- | :--- | :--- |
-| **CUBE16** | [`firmware/cube16/`](CUBE16/firmware/cube16) | Arduino IDE with the esp32 boards package 3.x, over USB-C. |
 | **ferrite64** | [`firmware/`](ferrite64/firmware) | Hold BOOTSEL while plugging in, then copy [`ferrite64.uf2`](ferrite64/firmware/ferrite64.uf2) to the drive that appears. |
 | **firefly-jar-electronics** | [`firmware/firefly/`](firefly-jar-electronics/firmware/firefly) | Arduino IDE with megaTinyCore, through the UPDI pad. |
 | **snowflake-earring** | [`firmware/`](snowflake-earring/firmware) | `avrdude` through the UPDI pad, at 3 V and with no cell fitted. |
+| **CUBE16** | [`firmware/cube16/`](CUBE16/firmware/cube16) | Arduino IDE with the esp32 boards package 3.x, over USB-C. |
 
 <br>
 
