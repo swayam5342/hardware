@@ -1,0 +1,21 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*%
+%TF.CreationDate,2026-12-24T15:55:30+00:00*%
+%TF.ProjectId,snowflake-earring,736e6f77-666c-4616-9b65-2d6561727269,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-12-24 15:55:30*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10R,2.500000X5.100000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,BT1*%
+X92400000Y-100000000D03*
+X107600000Y-100000000D03*
+%TD*%
+M02*

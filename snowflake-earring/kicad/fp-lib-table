@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "snowflake")(type "KiCad")(uri "${KIPRJMOD}/snowflake.pretty")(options "")(descr "KiCad footprints, silkscreen moved to Fab"))
+)
