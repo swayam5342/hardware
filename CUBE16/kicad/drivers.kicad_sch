@@ -1,4 +1,4 @@
-(kicad_sch (version 20230121) (generator cube16_gen) (uuid 2d23351e-bf7a-56f7-a15b-5a374ef26a60) (paper "A2") (title_block (title "CUBE16 - Column drivers") (date "2026-12-25") (rev "A"))
+(kicad_sch (version 20230121) (generator eeschema) (uuid 2d23351e-bf7a-56f7-a15b-5a374ef26a60) (paper "A2") (title_block (title "CUBE16 - Column drivers") (date "2026-12-25") (rev "A"))
  (lib_symbols
 (symbol "cube16:TLC5927"
     (in_bom yes)

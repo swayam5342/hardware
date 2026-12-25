@@ -1,4 +1,4 @@
-(kicad_sch (version 20230121) (generator cube16_gen) (uuid 4c8bad81-b4f3-5f55-8536-514f9b8446f6) (paper "A3") (title_block (title "CUBE16 - MCU, USB and power") (date "2026-12-25") (rev "A"))
+(kicad_sch (version 20230121) (generator eeschema) (uuid 4c8bad81-b4f3-5f55-8536-514f9b8446f6) (paper "A3") (title_block (title "CUBE16 - MCU, USB and power") (date "2026-12-25") (rev "A"))
  (lib_symbols
 (symbol "Connector:Screw_Terminal_01x02"
     (pin_names (offset 1.016) hide)

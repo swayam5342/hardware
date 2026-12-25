@@ -1,4 +1,4 @@
-(kicad_sch (version 20230121) (generator cube16_gen) (uuid b0d70100-62b8-5a3a-a3c7-4a4410d0d99b) (paper "A2") (title_block (title "CUBE16 - Layer switches") (date "2026-12-25") (rev "A"))
+(kicad_sch (version 20230121) (generator eeschema) (uuid b0d70100-62b8-5a3a-a3c7-4a4410d0d99b) (paper "A2") (title_block (title "CUBE16 - Layer switches") (date "2026-12-25") (rev "A"))
  (lib_symbols
 (symbol "74xx:74LS154"
     (pin_names (offset 1.016))

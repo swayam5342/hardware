@@ -1,6 +1,6 @@
 (kicad_symbol_lib
   (version 20220914)
-  (generator cube16_gen)
+  (generator kicad_symbol_editor)
   (symbol "PMOS_SO8"
     (pin_names hide)
     (in_bom yes)

@@ -1,4 +1,4 @@
-(kicad_sch (version 20230121) (generator cube16_gen) (uuid 0f5c614a-5f23-5d63-9ade-f727fb04bc19) (paper "A3") (title_block (title "CUBE16 - LED cube wiring") (date "2026-12-25") (rev "A"))
+(kicad_sch (version 20230121) (generator eeschema) (uuid 0f5c614a-5f23-5d63-9ade-f727fb04bc19) (paper "A3") (title_block (title "CUBE16 - LED cube wiring") (date "2026-12-25") (rev "A"))
  (lib_symbols
 (symbol "cube16:CUBE_TILE_4x4"
     (in_bom yes)
