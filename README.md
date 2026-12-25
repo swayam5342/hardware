@@ -39,9 +39,11 @@
 | [**firefly-jar-electronics**](firefly-jar-electronics/README.md) | 24 small boards that flash and sync by seeing each other, with no leader and no data wire. | ATtiny412 | Firefly and meadow (power) boards, 2 layers |
 | [**snowflake-earring**](snowflake-earring/README.md) | Six-arm earring with 30 LEDs, seven animations and a CR1220 coin cell. | ATtiny1616 | 46.8 mm tip to tip, 2 layers |
 
-| CUBE16 | ferrite64 | firefly-jar-electronics | snowflake-earring |
-| :---: | :---: | :---: | :---: |
-| <img src="CUBE16/docs/board-top.jpg" height="180" alt="CUBE16 board from above: a 16 by 16 grid of LED pads with the driver parts along the bottom edge"> | <img src="ferrite64/docs/board-top.png" height="180" alt="ferrite64 board from above: an 8 by 8 grid of core positions, with the Pico 2 at the top right"> | <img src="firefly-jar-electronics/boards.png" height="180" alt="Front and back of the firefly-shaped board and the round meadow board"> | <img src="snowflake-earring/images/front.png" height="180" alt="Front of the white and gold snowflake board with its LEDs, chip and button"> |
+| ferrite64 | firefly-jar-electronics | snowflake-earring |
+| :---: | :---: | :---: |
+| <img src="ferrite64/docs/board-top.png" height="240" alt="ferrite64 board from above: an 8 by 8 grid of core positions, with the Pico 2 at the top right"> | <img src="firefly-jar-electronics/boards.png" height="240" alt="Front and back of the firefly-shaped board and the round meadow board"> | <img src="snowflake-earring/images/front.png" height="240" alt="Front of the white and gold snowflake board with its LEDs, chip and button"> |
+| | **CUBE16** | |
+| | <img src="CUBE16/docs/board-top.jpg" height="240" alt="CUBE16 board from above: a 16 by 16 grid of LED pads with the driver parts along the bottom edge"> | |
 
 These are drawings from the board files, not photos.
 
