@@ -6,7 +6,7 @@
 
 **Four boards, from KiCad to firmware.**
 
-`hardware` holds four electronics projects: a **4,096-LED cube**, a **64-bit magnetic core memory**, a **jar of fireflies that sync by sight** and a **snowflake earring**. Each folder has the **PCB design**, the **Gerbers** to order it, the **firmware** and its own build guide.
+`hardware` holds four electronics projects: a **64-bit magnetic core memory**, a **jar of fireflies that sync by sight**, a **snowflake earring** and a **4,096-LED cube**. Each folder has the **PCB design**, the **Gerbers** to order it, the **firmware** and its own build guide.
 
 [![KiCad](https://img.shields.io/badge/KiCad-7%20%7C%209-4cb3f0?style=flat-square&logo=kicad&logoColor=white&labelColor=0d3a55)](#prerequisites)
 [![Firmware](https://img.shields.io/badge/firmware-C%20%2F%20C%2B%2B-4cb3f0?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0d3a55)](#firmware)
